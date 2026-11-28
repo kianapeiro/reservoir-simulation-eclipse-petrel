@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.Gidlow droid="://QI.AVO.Gidlow/b9611ac8-61d1-4d71-b9a0-7a3f83eef4f9">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Gidlow/b9611ac8-61d1-4d71-b9a0-7a3f83eef4f9</Droid>
+  </QI.AVO.Gidlow>
+  <QI.AVO.Gidlow droid="://QI.AVO.Gidlow/4165852c-627c-407e-87c2-9208ebecd5ab">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Gidlow/4165852c-627c-407e-87c2-9208ebecd5ab</Droid>
+  </QI.AVO.Gidlow>
+  <QI.AVO.Gidlow droid="://QI.AVO.Gidlow/d858028b-2744-4832-a3ee-ac634d128eb9">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Gidlow/d858028b-2744-4832-a3ee-ac634d128eb9</Droid>
+  </QI.AVO.Gidlow>
+</XmlAutoDataSource>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PrPanGardner droid="://QI.AVO.PrPanGardner/0fcd72ad-f742-489f-a5e8-61ce40d022f5">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrPanGardner/0fcd72ad-f742-489f-a5e8-61ce40d022f5</Droid>
+  </QI.AVO.PrPanGardner>
+  <QI.AVO.PrPanGardner droid="://QI.AVO.PrPanGardner/0afb503c-2e50-40cd-92b0-ea2335e78de3">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrPanGardner/0afb503c-2e50-40cd-92b0-ea2335e78de3</Droid>
+  </QI.AVO.PrPanGardner>
+</XmlAutoDataSource>

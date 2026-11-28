@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PWaveVelocityCt droid="://QI.AVO.PWaveVelocityCt/c261fddd-4001-42f0-b7b2-e9fe116ade5b">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.PWaveVelocityCt/c261fddd-4001-42f0-b7b2-e9fe116ade5b</Droid>
+  </QI.AVO.PWaveVelocityCt>
+  <QI.AVO.PWaveVelocityCt droid="://QI.AVO.PWaveVelocityCt/630d7425-8d10-42fd-b132-66c8e826e9a8">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.PWaveVelocityCt/630d7425-8d10-42fd-b132-66c8e826e9a8</Droid>
+  </QI.AVO.PWaveVelocityCt>
+</XmlAutoDataSource>

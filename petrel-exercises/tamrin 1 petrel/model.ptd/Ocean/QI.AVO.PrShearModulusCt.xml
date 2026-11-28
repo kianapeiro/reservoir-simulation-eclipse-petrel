@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PrShearModulusCt droid="://QI.AVO.PrShearModulusCt/58b9614d-66f3-4042-a5b7-5f41aa3ed985">
+    <VpVsRatio>2</VpVsRatio>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrShearModulusCt/58b9614d-66f3-4042-a5b7-5f41aa3ed985</Droid>
+  </QI.AVO.PrShearModulusCt>
+  <QI.AVO.PrShearModulusCt droid="://QI.AVO.PrShearModulusCt/c47ecaf7-eea4-479c-9f54-f62505c65763">
+    <VpVsRatio>2</VpVsRatio>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrShearModulusCt/c47ecaf7-eea4-479c-9f54-f62505c65763</Droid>
+  </QI.AVO.PrShearModulusCt>
+</XmlAutoDataSource>

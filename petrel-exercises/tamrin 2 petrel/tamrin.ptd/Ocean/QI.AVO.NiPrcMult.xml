@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.NiPrcMult droid="://QI.AVO.NiPrcMult/16332ce8-50fd-47fb-8238-c2d1199a6f16">
+    <RotationAngle>0</RotationAngle>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.NiPrcMult/16332ce8-50fd-47fb-8238-c2d1199a6f16</Droid>
+  </QI.AVO.NiPrcMult>
+  <QI.AVO.NiPrcMult droid="://QI.AVO.NiPrcMult/b655bc9a-120c-4b89-a7bd-e0dee6a9891a">
+    <RotationAngle>0</RotationAngle>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.NiPrcMult/b655bc9a-120c-4b89-a7bd-e0dee6a9891a</Droid>
+  </QI.AVO.NiPrcMult>
+  <QI.AVO.NiPrcMult droid="://QI.AVO.NiPrcMult/bc9080cf-2c37-445d-8b62-b2d120efe271">
+    <RotationAngle>0</RotationAngle>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.NiPrcMult/bc9080cf-2c37-445d-8b62-b2d120efe271</Droid>
+  </QI.AVO.NiPrcMult>
+</XmlAutoDataSource>

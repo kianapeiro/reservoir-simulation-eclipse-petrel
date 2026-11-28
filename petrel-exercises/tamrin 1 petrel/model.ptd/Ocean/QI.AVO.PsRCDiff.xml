@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PsRCDiff droid="://QI.AVO.PsRCDiff/85103e16-121f-42f9-9923-21979ff826ce">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.PsRCDiff/85103e16-121f-42f9-9923-21979ff826ce</Droid>
+  </QI.AVO.PsRCDiff>
+  <QI.AVO.PsRCDiff droid="://QI.AVO.PsRCDiff/3aa6151f-99a1-425b-b03d-0da40e1349c3">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.PsRCDiff/3aa6151f-99a1-425b-b03d-0da40e1349c3</Droid>
+  </QI.AVO.PsRCDiff>
+</XmlAutoDataSource>

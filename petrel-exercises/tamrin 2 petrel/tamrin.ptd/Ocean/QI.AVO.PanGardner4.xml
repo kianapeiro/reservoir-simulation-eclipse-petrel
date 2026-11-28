@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PanGardner4 droid="://QI.AVO.PanGardner4/6c119622-2c4f-4fc4-b3c9-7064e2b7ec54">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.PanGardner4/6c119622-2c4f-4fc4-b3c9-7064e2b7ec54</Droid>
+  </QI.AVO.PanGardner4>
+  <QI.AVO.PanGardner4 droid="://QI.AVO.PanGardner4/1abaa901-c8cc-4d91-9b81-a860fd8d9194">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.PanGardner4/1abaa901-c8cc-4d91-9b81-a860fd8d9194</Droid>
+  </QI.AVO.PanGardner4>
+  <QI.AVO.PanGardner4 droid="://QI.AVO.PanGardner4/ac6dc53a-5e57-4358-a8b2-d9a2fcb11ab3">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.PanGardner4/ac6dc53a-5e57-4358-a8b2-d9a2fcb11ab3</Droid>
+  </QI.AVO.PanGardner4>
+</XmlAutoDataSource>

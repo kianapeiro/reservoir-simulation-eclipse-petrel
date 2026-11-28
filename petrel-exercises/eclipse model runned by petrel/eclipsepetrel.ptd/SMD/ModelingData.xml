@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<ModelingDataSource Type="IDataSource" Version="4.1">
+  <LastId>0</LastId>
+  <StructuralModelCollectionImpl Type="IDomainObjectImpl" Version="4.1">
+    <DroidString>://StructuralModelingData/Type=IStructuralModelCollectionImpl&amp;Id=5bf25ae5bcbf41cc857e08ad202d4375</DroidString>
+    <ModelingEntityId>5bf25ae5bcbf41cc857e08ad202d4375</ModelingEntityId>
+    <Name>Structural modeling root Friday 09/16/2022 13:10:42</Name>
+    <Color>0</Color>
+    <LastModificationTime>637989306425571189</LastModificationTime>
+    <LastModificationUser>KIANA PEIRO</LastModificationUser>
+  </StructuralModelCollectionImpl>
+</ModelingDataSource>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.InTimesGr droid="://QI.AVO.InTimesGr/c8671d99-6792-4b87-89ec-4f2a544d5691">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.InTimesGr/c8671d99-6792-4b87-89ec-4f2a544d5691</Droid>
+  </QI.AVO.InTimesGr>
+  <QI.AVO.InTimesGr droid="://QI.AVO.InTimesGr/38d5b445-ac2f-41f4-b4b4-95ab825936fb">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.InTimesGr/38d5b445-ac2f-41f4-b4b4-95ab825936fb</Droid>
+  </QI.AVO.InTimesGr>
+  <QI.AVO.InTimesGr droid="://QI.AVO.InTimesGr/a95cc449-7977-475b-8777-920462335bde">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.InTimesGr/a95cc449-7977-475b-8777-920462335bde</Droid>
+  </QI.AVO.InTimesGr>
+</XmlAutoDataSource>

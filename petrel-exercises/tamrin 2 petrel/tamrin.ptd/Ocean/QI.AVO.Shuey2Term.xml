@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.Shuey2Term droid="://QI.AVO.Shuey2Term/ddaeae84-5f0d-4cc0-ae63-202d4d3eff88">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Shuey2Term/ddaeae84-5f0d-4cc0-ae63-202d4d3eff88</Droid>
+  </QI.AVO.Shuey2Term>
+  <QI.AVO.Shuey2Term droid="://QI.AVO.Shuey2Term/321c3fcd-8d71-4235-8232-bd095c1bd324">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Shuey2Term/321c3fcd-8d71-4235-8232-bd095c1bd324</Droid>
+  </QI.AVO.Shuey2Term>
+  <QI.AVO.Shuey2Term droid="://QI.AVO.Shuey2Term/146cc7e3-8c45-4e14-a0f7-71d8bb2233c0">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Shuey2Term/146cc7e3-8c45-4e14-a0f7-71d8bb2233c0</Droid>
+  </QI.AVO.Shuey2Term>
+</XmlAutoDataSource>

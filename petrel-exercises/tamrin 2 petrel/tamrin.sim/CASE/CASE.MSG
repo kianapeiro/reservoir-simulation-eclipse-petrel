@@ -1,0 +1,203 @@
+<eclipse>
+<message source="eclrun" date="" time="0">
+Executing ECLIPSE on pc system with x86_64 architecture named kianapeiro
+</message>
+<message source="eclrun" date="" time="0">
+Executing ECLIPSE on pc system with x86_64 architecture named kianapeiro
+</message>
+<message source="eclrun" date="" time="0">
+Process ID is 7040
+</message>
+<message source="eclrun" date="" time="0">
+Starting HDF conversion ...
+</message>
+<message source="eclrun" date="" time="0">
+HDF conversion completed successfully.
+</message>
+<message source="eclrun" date="" time="0">
+Simulation has finished.
+</message>
+<message source="eclrun" date="" time="0">
+Executing ECLIPSE on pc system with x86_64 architecture named kianapeiro
+</message>
+<message source="eclrun" date="" time="0">
+Executing ECLIPSE on pc system with x86_64 architecture named kianapeiro
+</message>
+<message source="eclrun" date="" time="0">
+Process ID is 7040
+</message>
+<message source="eclrun" date="" time="0">
+Starting HDF conversion ...
+</message>
+<message source="eclrun" date="" time="0">
+HDF conversion completed successfully.
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ CHECKING FOR LICENSES                                                   
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ THE MEMORY REQUIRED TO PROCESS THE GRID SECTION IS                      
+     351640 BYTES                                                        
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ THE .GSG FILE HAS BEEN OPENED SUCCESSFULLY.                             
+ GRID WILL BE TREATED AS IF IN GDFILE FORMAT                             
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ CORNER POINT GRID WITH STRAIGHT PILLARS BEING IMPORTED                  
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ GLOBAL GRID GEOMETRY IMPORTED USING .GSG FILE HAS                       
+ BEEN READ SUCCESSFULLY. THE INPUT GRID IS                               
+   20 x 20 x 1                                                           
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD ACTNUM   IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD PERMX    IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD PERMY    IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD PERMZ    IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD PORO     IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD NTG      IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ NEITHER OLDTRAN,OLDTRANR NOR NEWTRAN SPECIFIED                          
+ TRANSMISSIBILITIES TO BE CALCULATED                                     
+ USING  NEWTRAN                                                          
+</message>
+<comment date="1/1/2022" time="0.00000000000000">
+ NO NON-NEIGHBOUR CONNECTIONS FOUND                                      
+</comment>
+<message date="1/1/2022" time="0.00000000000000">
+ NUMBER OF ACTIVE CELLS IS 400                                           
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ THE MEMORY REQUIRED TO PROCESS THE SOLUTION SECTION IS                  
+     919472 BYTES                                                        
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+    62179 CHARACTER VARIABLES USED                                       
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ THE ROCK DATA FOR EACH BLOCK WILL CORRESPOND                            
+ TO THE ROCK REGION NUMBERS (ROCKNUM) AS THE                             
+ THIRD ITEM IN THE ROCKOPTS KEYWORD HAS BEEN                             
+ SET TO ROCKNUM                                                          
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD SATNUM   IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD PVTNUM   IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD ROCKNUM  IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ KEYWORD EQLNUM   IMPORTED FROM .GSG FILE                                
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ DRSDT KEYWORD HAS NOT BEEN ENTERED, SO THE                              
+ MAXIMUM GAS RE-SOLUTION RATE IS DEFAULTED TO INFINITY.                  
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ RESTART FILE WRITTEN   REPORT     0                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2022" time="0.00000000000000">
+ ******************************************                              
+ * GROUP FIELD    HAS CHANGED TO          *                              
+ *  GAS   PRODUCTION RATE CONTROL         *                              
+ * FROM TIME      0.00   DAYS  .          *                              
+ ******************************************                              
+</message>
+<message date="1/1/2023" time="365.00000000000000">
+ RESTART FILE WRITTEN   REPORT     1                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2024" time="730.00000000000000">
+ RESTART FILE WRITTEN   REPORT     2                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2025" time="1096.00000000000000">
+ RESTART FILE WRITTEN   REPORT     3                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2026" time="1461.00000000000000">
+ RESTART FILE WRITTEN   REPORT     4                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2027" time="1826.00000000000000">
+ RESTART FILE WRITTEN   REPORT     5                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2028" time="2191.00000000000000">
+ RESTART FILE WRITTEN   REPORT     6                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2029" time="2557.00000000000000">
+ RESTART FILE WRITTEN   REPORT     7                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2030" time="2922.00000000000000">
+ RESTART FILE WRITTEN   REPORT     8                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2031" time="3287.00000000000000">
+ RESTART FILE WRITTEN   REPORT     9                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2032" time="3652.00000000000000">
+ RESTART FILE WRITTEN   REPORT    10                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2033" time="4018.00000000000000">
+ RESTART FILE WRITTEN   REPORT    11                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2034" time="4383.00000000000000">
+ RESTART FILE WRITTEN   REPORT    12                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2035" time="4748.00000000000000">
+ RESTART FILE WRITTEN   REPORT    13                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2036" time="5113.00000000000000">
+ RESTART FILE WRITTEN   REPORT    14                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2037" time="5479.00000000000000">
+ RESTART FILE WRITTEN   REPORT    15                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2038" time="5844.00000000000000">
+ RESTART FILE WRITTEN   REPORT    16                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2039" time="6209.00000000000000">
+ RESTART FILE WRITTEN   REPORT    17                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2040" time="6574.00000000000000">
+ RESTART FILE WRITTEN   REPORT    18                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2041" time="6940.00000000000000">
+ RESTART FILE WRITTEN   REPORT    19                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+<message date="1/1/2042" time="7305.00000000000000">
+ RESTART FILE WRITTEN   REPORT    20                                     
+ RESTART INCLUDES INTERBLOCK FLOWS                                       
+</message>
+</eclipse>

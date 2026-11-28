@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PrGasIndicatorFrmInGr droid="://QI.AVO.PrGasIndicatorFrmInGr/e43a7987-f49a-4331-972c-01d95afe3a1f">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrGasIndicatorFrmInGr/e43a7987-f49a-4331-972c-01d95afe3a1f</Droid>
+  </QI.AVO.PrGasIndicatorFrmInGr>
+  <QI.AVO.PrGasIndicatorFrmInGr droid="://QI.AVO.PrGasIndicatorFrmInGr/52b2558c-03c9-4772-80aa-ffa4a5b0e726">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrGasIndicatorFrmInGr/52b2558c-03c9-4772-80aa-ffa4a5b0e726</Droid>
+  </QI.AVO.PrGasIndicatorFrmInGr>
+  <QI.AVO.PrGasIndicatorFrmInGr droid="://QI.AVO.PrGasIndicatorFrmInGr/a97d9ff3-0ca5-49ad-9a9c-5a3fc3a902f2">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrGasIndicatorFrmInGr/a97d9ff3-0ca5-49ad-9a9c-5a3fc3a902f2</Droid>
+  </QI.AVO.PrGasIndicatorFrmInGr>
+</XmlAutoDataSource>

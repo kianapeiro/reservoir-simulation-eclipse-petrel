@@ -1,0 +1,82 @@
+-- Generated [
+-- Format      : ECLIPSE keywords (ASCII)
+-- Exported by : Petrel 2017.4 Schlumberger
+-- User name   : KIANA PEIRO
+-- Date        : Friday, September 16 2022 23:05:16
+-- Project     : tamrin.pet
+-- Generated ]
+
+RUNSPEC
+
+TITLE                                  -- Generated : Petrel
+'CASE'
+
+WELLDIMS                               -- Generated : Petrel
+  1 1 2 1 /
+
+START                                  -- Generated : Petrel
+  1 JAN 2022 /
+
+DISGAS                                 -- Generated : Petrel
+
+WATER                                  -- Generated : Petrel
+
+OIL                                    -- Generated : Petrel
+
+GAS                                    -- Generated : Petrel
+
+PETOPTS                                -- Generated : Petrel
+INITNNC EDITSUPP /
+
+MONITOR                                -- Generated : Petrel
+
+MULTOUT                                -- Generated : Petrel
+
+METRIC                                 -- Generated : Petrel
+
+DIMENS                                 -- Generated : Petrel
+  20 20 1 /
+
+TABDIMS                                -- Generated : Petrel
+  12* 1 /
+
+GRID
+
+INCLUDE                                -- Generated : Petrel
+'CASE_GRID.INC' /
+
+NOECHO                                 -- Generated : Petrel
+
+PETGRID                                -- Generated : Petrel
+'CASE.GSG' /
+
+ECHO                                   -- Generated : Petrel
+
+EDIT
+
+PROPS
+
+INCLUDE                                -- Generated : Petrel
+'CASE_PROPS.INC' /
+
+REGIONS
+
+NOECHO                                 -- Generated : Petrel
+
+ECHO                                   -- Generated : Petrel
+
+SOLUTION
+
+INCLUDE                                -- Generated : Petrel
+'CASE_SOL.INC' /
+
+SUMMARY
+
+INCLUDE                                -- Generated : Petrel
+'CASE_SUM.INC' /
+
+SCHEDULE
+
+INCLUDE                                -- Generated : Petrel
+'CASE_SCH.INC' /
+

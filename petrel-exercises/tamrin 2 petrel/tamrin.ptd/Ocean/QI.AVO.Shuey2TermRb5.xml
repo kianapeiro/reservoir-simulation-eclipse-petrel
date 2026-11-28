@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.Shuey2TermRb5 droid="://QI.AVO.Shuey2TermRb5/73223bc8-4a5a-4bc2-b2d8-bc6b3328b361">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.RobustWaldenArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <ScaleFactor>2.1</ScaleFactor>
+      <Overlap>0</Overlap>
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Shuey2TermRb5/73223bc8-4a5a-4bc2-b2d8-bc6b3328b361</Droid>
+  </QI.AVO.Shuey2TermRb5>
+  <QI.AVO.Shuey2TermRb5 droid="://QI.AVO.Shuey2TermRb5/9808c2d5-ad2c-4a8c-a904-20dfee00270e">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.RobustWaldenArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <ScaleFactor>2.1</ScaleFactor>
+      <Overlap>0</Overlap>
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Shuey2TermRb5/9808c2d5-ad2c-4a8c-a904-20dfee00270e</Droid>
+  </QI.AVO.Shuey2TermRb5>
+  <QI.AVO.Shuey2TermRb5 droid="://QI.AVO.Shuey2TermRb5/073eab0b-3c32-4b29-9609-3c7c57b0c2cb">
+    <AdditionalSeismic />
+    <Angles>
+      <Item>0</Item>
+      <Item>0</Item>
+      <Item>0</Item>
+    </Angles>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.RobustWaldenArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <ScaleFactor>2.1</ScaleFactor>
+      <Overlap>0</Overlap>
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.Shuey2TermRb5/073eab0b-3c32-4b29-9609-3c7c57b0c2cb</Droid>
+  </QI.AVO.Shuey2TermRb5>
+</XmlAutoDataSource>

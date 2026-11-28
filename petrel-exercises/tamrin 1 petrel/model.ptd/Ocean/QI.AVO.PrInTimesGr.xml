@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PrInTimesGr droid="://QI.AVO.PrInTimesGr/42751acd-7102-47c9-8cd2-dfdfb6ae0e4f">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrInTimesGr/42751acd-7102-47c9-8cd2-dfdfb6ae0e4f</Droid>
+  </QI.AVO.PrInTimesGr>
+  <QI.AVO.PrInTimesGr droid="://QI.AVO.PrInTimesGr/b50441aa-9676-4fcb-a425-fa42d482bb53">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrInTimesGr/b50441aa-9676-4fcb-a425-fa42d482bb53</Droid>
+  </QI.AVO.PrInTimesGr>
+</XmlAutoDataSource>

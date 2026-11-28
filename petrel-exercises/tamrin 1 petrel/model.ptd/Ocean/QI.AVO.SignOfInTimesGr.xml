@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.SignOfInTimesGr droid="://QI.AVO.SignOfInTimesGr/ce6de3fc-4816-499e-9466-df15c62c7bbf">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.SignOfInTimesGr/ce6de3fc-4816-499e-9466-df15c62c7bbf</Droid>
+  </QI.AVO.SignOfInTimesGr>
+  <QI.AVO.SignOfInTimesGr droid="://QI.AVO.SignOfInTimesGr/88309b19-80a0-48d5-a293-37c31d6fc0d1">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.SignOfInTimesGr/88309b19-80a0-48d5-a293-37c31d6fc0d1</Droid>
+  </QI.AVO.SignOfInTimesGr>
+</XmlAutoDataSource>

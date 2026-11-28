@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.SWaveImpedanceCt droid="://QI.AVO.SWaveImpedanceCt/9ee42a44-dc95-42ae-9ea5-ea1dd94fc57a">
+    <VpVsRatio>2</VpVsRatio>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.SWaveImpedanceCt/9ee42a44-dc95-42ae-9ea5-ea1dd94fc57a</Droid>
+  </QI.AVO.SWaveImpedanceCt>
+  <QI.AVO.SWaveImpedanceCt droid="://QI.AVO.SWaveImpedanceCt/6aee90d3-79de-40f9-bda9-2a87e57f15a8">
+    <VpVsRatio>2</VpVsRatio>
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.SWaveImpedanceCt/6aee90d3-79de-40f9-bda9-2a87e57f15a8</Droid>
+  </QI.AVO.SWaveImpedanceCt>
+</XmlAutoDataSource>

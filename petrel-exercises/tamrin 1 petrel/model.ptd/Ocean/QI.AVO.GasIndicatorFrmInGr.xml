@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.GasIndicatorFrmInGr droid="://QI.AVO.GasIndicatorFrmInGr/e2196c4d-ab25-4467-84a0-67ce99e07a01">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.GasIndicatorFrmInGr/e2196c4d-ab25-4467-84a0-67ce99e07a01</Droid>
+  </QI.AVO.GasIndicatorFrmInGr>
+  <QI.AVO.GasIndicatorFrmInGr droid="://QI.AVO.GasIndicatorFrmInGr/6a5a3d6b-9f5d-41a3-b1fd-a5b3920075d9">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <Droid>://QI.AVO.GasIndicatorFrmInGr/6a5a3d6b-9f5d-41a3-b1fd-a5b3920075d9</Droid>
+  </QI.AVO.GasIndicatorFrmInGr>
+</XmlAutoDataSource>

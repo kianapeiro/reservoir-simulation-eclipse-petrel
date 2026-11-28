@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlAutoDataSource Version="1">
+  <QI.AVO.PrUniaxialComprModCt droid="://QI.AVO.PrUniaxialComprModCt/b60c89ab-556d-4f96-9dd3-3de09f6bb97e">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrUniaxialComprModCt/b60c89ab-556d-4f96-9dd3-3de09f6bb97e</Droid>
+  </QI.AVO.PrUniaxialComprModCt>
+  <QI.AVO.PrUniaxialComprModCt droid="://QI.AVO.PrUniaxialComprModCt/276230b5-1464-4410-b9ed-8b500f0c0b77">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrUniaxialComprModCt/276230b5-1464-4410-b9ed-8b500f0c0b77</Droid>
+  </QI.AVO.PrUniaxialComprModCt>
+  <QI.AVO.PrUniaxialComprModCt droid="://QI.AVO.PrUniaxialComprModCt/8005ac0e-046f-4c1f-8a22-ccadd795b967">
+    <PolynomialFitArguments Type="Slb.Brgc.Avo.Core.LineFitting.PolynomialFitting.LeastSquaresSecondOrderArgumentPackage" Assembly="Slb.Petrel.QI.AVO.Core" XmlSerializableMagic="42">
+      <InvertAxes>False</InvertAxes>
+    </PolynomialFitArguments>
+    <MinTrace>0</MinTrace>
+    <MaxTrace>0</MaxTrace>
+    <Step>0</Step>
+    <Droid>://QI.AVO.PrUniaxialComprModCt/8005ac0e-046f-4c1f-8a22-ccadd795b967</Droid>
+  </QI.AVO.PrUniaxialComprModCt>
+</XmlAutoDataSource>
